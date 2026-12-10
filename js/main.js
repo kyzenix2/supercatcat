@@ -6,7 +6,7 @@ const TOKEN_NAME = 'Super Cat';
 const TICKER = '$SC';
 const CHAIN = 'Robinhood Chain';          // Ethereum L2, chain ID 4663 (0x1237)
 const CONTRACT_ADDRESS = '';              // <- paste the Robinhood Chain CA here (0x...)
-const X_URL = '';                         // e.g. 'https://x.com/yourhandle'  (empty = button hidden)
+const X_URL = 'https://x.com/super_cat_meme';  // empty = button hidden
 const TELEGRAM_URL = '';                  // e.g. 'https://t.me/yourgroup'    (empty = button hidden)
 
 const BUY_URL      = CONTRACT_ADDRESS ? 'https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=' + CONTRACT_ADDRESS : '';
